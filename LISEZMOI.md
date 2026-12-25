@@ -1,0 +1,1 @@
+Les fiches clients (chiffrées) sont sur la branche gh-pages, dossier clients/. Ce dépôt ne sert aucune page.
